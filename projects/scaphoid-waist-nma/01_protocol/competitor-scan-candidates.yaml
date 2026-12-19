@@ -1,0 +1,42 @@
+# Competitor-scan candidate (draft) for topic_competitor_scan.py
+scan:
+  registry_years: 3
+  review_years: 3
+  positive_control: CRD420251083802
+
+candidates:
+  - id: scaphoid-waist-nma
+    title: "Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid waist fractures: a network meta-analysis"
+    review_question: "In adults with acute non-displaced (or minimally displaced) scaphoid waist fractures, how do different cast types (thumb spica, Colles/below-elbow without thumb, above-elbow) compare with percutaneous/minimally invasive screw fixation for union, time to union, function and complications?"
+    analysis: nma
+    pico:
+      condition: ["scaphoid fracture", "scaphoid fractures", "scaphoid waist fracture", "scaphoid waist fractures",
+                  "fracture of the scaphoid", "scaphoid"]
+      population: ["adults with acute non-displaced or minimally displaced scaphoid waist fractures"]
+      intervention: ["cast", "casting", "plaster", "immobilisation", "immobilization", "thumb spica", "below-elbow",
+                     "above-elbow", "Colles cast", "conservative", "nonoperative", "non-operative",
+                     "screw fixation", "percutaneous", "internal fixation", "Herbert screw", "surgery", "surgical", "operative"]
+      setting: ["acute", "non-displaced", "nondisplaced", "undisplaced", "minimally displaced", "waist"]
+      exclude_terms: ["scaphoid nonunion", "scaphoid non-union", "established nonunion", "proximal pole", "children", "paediatric", "pediatric"]
+      outcomes: ["union", "time to union", "nonunion", "PRWE", "DASH", "return to work", "complications"]
+    key_trials:
+      - {name: "SWIFFT", pmid: "32771106", date: "2020-08"}
+    assessments: {connected_rct_network: true, transitivity: true, substantive_novelty: true}  # confirmed by user 2026-12-19 (preliminary, abstract-level; transitivity re-checked at Stage 03b)
+    # Adjudicated 2026-12-19 after reading each full PROSPERO record (rendered page).
+    # Novelty: separate cast-type nodes in one network; every registered review pools all casts as one arm.
+    adjudications:
+      CRD420261472250: {verdict: different, note: "completed pairwise MA surgery vs any cast pooled (RD/MD); no cast-type nodes, no NMA"}
+      CRD420261445169: {verdict: different, note: "ongoing, narrative synthesis only, conservative vs percutaneous screw; RCT+non-RCT; no cast-type comparison"}
+      CRD420261324973: {verdict: different, note: "ongoing pairwise MA (RevMan) below-elbow thumb spica vs early fixation; casts pooled; no NMA"}
+      CRD420251054950: {verdict: different, note: "robotic vs freehand screw insertion; no cast arm"}
+      CRD42025639484: {verdict: different, note: "ongoing pairwise Acutrak screw vs cast, includes observational; no cast-type nodes"}
+      CRD42024549205: {verdict: different, note: "pairwise surgery vs nonsurgical (plaster or brace pooled), RCTs; published as PMID 41267607"}
+      CRD42024524604: {verdict: different, note: "one vs two screws, acute and nonunion; no cast arm"}
+      CRD42022311429: {verdict: different, note: "pairwise conservative vs surgery for acute scaphoid fracture; casts pooled"}
+      CRD42021282922: {verdict: different, note: "completed pairwise MA (RR) conservative vs surgery; casts pooled"}
+      CRD42021257031: {verdict: different, note: "thumb vs thumb-free immobilisation, narrative synthesis, no surgery arm; published PMID 40321365"}
+      CRD42019147309: {verdict: different, note: "2019 pairwise surgery vs conservative (<=2 mm displaced); casts pooled"}
+      PMID:42226878: {verdict: different, note: "Cureus 2026 pairwise MA (4 RCT cohorts) early fixation vs cast, casts pooled; no NMA"}
+      PMID:41983461: {verdict: different, note: "JAAOS 2026 proportion MA of nonunion by fracture location, incl. non-RCTs; no comparative cast-type network"}
+      PMID:41267607: {verdict: different, note: "Clin Ter 2025 pairwise MA 7 RCTs surgical vs nonsurgical, casts/brace pooled"}
+      PMID:40321365: {verdict: different, note: "HK J Occup Ther 2025 narrative SR thumb vs no-thumb cast; no surgery arm, no pooling/NMA"}

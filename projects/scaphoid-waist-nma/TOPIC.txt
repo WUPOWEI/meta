@@ -1,0 +1,8 @@
+急性無移位舟狀骨腰部骨折之石膏固定方式與微創螺釘比較：網狀統合分析
+Cast immobilisation methods versus percutaneous (minimally invasive) screw fixation for acute non-displaced scaphoid waist fractures: a network meta-analysis
+
+Population: adults with acute non-displaced (or minimally displaced) scaphoid waist fractures
+Interventions: thumb spica cast; below-elbow cast without thumb (Colles-type); above-elbow cast; percutaneous / minimally invasive screw fixation
+Outcomes: union rate, time to union, nonunion, function (PRWE, DASH), grip strength, return to work, complications
+Study design: randomised controlled trials only
+Analysis: network meta-analysis candidate (>=3 treatments)

@@ -1,0 +1,2951 @@
+{
+  "meta": {
+    "scanned_at": "2026-12-19T07:22:52+00:00",
+    "positive_control": {
+      "ok": true,
+      "accession": "CRD420251083802",
+      "title": "Comparative Efficacy and Safety of Immunotherapeutic Strategies for Cervical Cancer: A Network Meta-Analysis of Randomized Controlled Trials"
+    },
+    "inplasy_control": {
+      "ok": true,
+      "accession": "INPLASY202030017",
+      "error": null
+    },
+    "osf_control": {
+      "ok": true,
+      "accession": "OSF:apwef",
+      "error": null
+    },
+    "registry_since_year": 2024,
+    "review_since": "2023-12-19",
+    "candidates_file": "../../projects/scaphoid-waist-nma/01_protocol/competitor-scan-candidates.yaml",
+    "similar": false
+  },
+  "results": [
+    {
+      "id": "scaphoid-waist-nma",
+      "title": "Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid waist fractures: a network meta-analysis",
+      "decision": "GO",
+      "reasons": [
+        "competitor scan clean and all manual gates passed"
+      ],
+      "checks": {
+        "prospero": [
+          {
+            "label": "condition AND intervention AND setting, all years",
+            "query": "(\"scaphoid fracture\" OR \"scaphoid fractures\" OR \"scaphoid waist fracture\" OR \"scaphoid waist fractures\" OR \"fracture of the scaphoid\" OR scaphoid) AND (cast OR casting OR plaster OR immobilisation OR immobilization OR \"thumb spica\" OR \"below-elbow\" OR \"above-elbow\" OR \"Colles cast\" OR conservative OR nonoperative OR \"non-operative\" OR \"screw fixation\" OR percutaneous OR \"internal fixation\" OR \"Herbert screw\" OR surgery OR surgical OR operative) AND (acute OR \"non-displaced\" OR nondisplaced OR undisplaced OR \"minimally displaced\" OR waist)",
+            "filters": [],
+            "ok": true,
+            "total_hits": 70,
+            "retrieved": 70,
+            "truncated": false
+          },
+          {
+            "label": "condition AND setting, registry window",
+            "query": "(\"scaphoid fracture\" OR \"scaphoid fractures\" OR \"scaphoid waist fracture\" OR \"scaphoid waist fractures\" OR \"fracture of the scaphoid\" OR scaphoid) AND (acute OR \"non-displaced\" OR nondisplaced OR undisplaced OR \"minimally displaced\" OR waist)",
+            "filters": [
+              {
+                "name": "yearfirstpublished",
+                "value": [
+                  "2024",
+                  "2025",
+                  "2026"
+                ]
+              }
+            ],
+            "ok": true,
+            "total_hits": 52,
+            "retrieved": 52,
+            "truncated": false
+          }
+        ],
+        "inplasy": [
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "casting"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "plaster"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "immobilisation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "immobilization"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "thumb spica"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "below-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "above-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "Colles cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "conservative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "nonoperative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "non-operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "screw fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "percutaneous"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "internal fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "Herbert screw"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "surgery"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "surgical"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fracture",
+              "operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "casting"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "plaster"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "immobilisation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "immobilization"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "thumb spica"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "below-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "above-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "Colles cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "conservative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "nonoperative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "non-operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "screw fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "percutaneous"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "internal fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "Herbert screw"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "surgery"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "surgical"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid fractures",
+              "operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "casting"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "plaster"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "immobilisation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "immobilization"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "thumb spica"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "below-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "above-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "Colles cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "conservative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "nonoperative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "non-operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "screw fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "percutaneous"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "internal fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "Herbert screw"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "surgery"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "surgical"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fracture",
+              "operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "casting"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "plaster"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "immobilisation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "immobilization"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "thumb spica"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "below-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "above-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "Colles cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "conservative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "nonoperative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "non-operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "screw fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "percutaneous"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "internal fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "Herbert screw"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "surgery"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "surgical"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid waist fractures",
+              "operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "casting"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "plaster"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "immobilisation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "immobilization"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "thumb spica"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "below-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "above-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "Colles cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "conservative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "nonoperative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "non-operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "screw fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "percutaneous"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "internal fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "Herbert screw"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "surgery"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "surgical"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "fracture of the scaphoid",
+              "operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "casting"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "plaster"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "immobilisation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "immobilization"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "thumb spica"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "below-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "above-elbow"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "Colles cast"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "conservative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "nonoperative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "non-operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "screw fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "percutaneous"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "internal fixation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "Herbert screw"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "surgery"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "surgical"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "scaphoid",
+              "operative"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "scaphoid fracture"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "scaphoid fractures"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "scaphoid waist fracture"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "scaphoid waist fractures"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "fracture of the scaphoid"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "scaphoid"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          }
+        ],
+        "osf": [
+          {
+            "title": "scaphoid fracture",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "scaphoid fractures",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "scaphoid waist fracture",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "scaphoid waist fractures",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "fracture of the scaphoid",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "scaphoid",
+            "since": "2024-01-01",
+            "total_hits": 4,
+            "retrieved": 4,
+            "truncated": false,
+            "ok": true
+          }
+        ],
+        "duplicate_groups": 1,
+        "pubmed": {
+          "query": "(\"scaphoid fracture\"[tiab] OR \"scaphoid fractures\"[tiab] OR \"scaphoid waist fracture\"[tiab] OR \"scaphoid waist fractures\"[tiab] OR \"fracture of the scaphoid\"[tiab] OR \"scaphoid\"[tiab]) AND (\"cast\"[tiab] OR \"casting\"[tiab] OR \"plaster\"[tiab] OR \"immobilisation\"[tiab] OR \"immobilization\"[tiab] OR \"thumb spica\"[tiab] OR \"below-elbow\"[tiab] OR \"above-elbow\"[tiab] OR \"Colles cast\"[tiab] OR \"conservative\"[tiab] OR \"nonoperative\"[tiab] OR \"non-operative\"[tiab] OR \"screw fixation\"[tiab] OR \"percutaneous\"[tiab] OR \"internal fixation\"[tiab] OR \"Herbert screw\"[tiab] OR \"surgery\"[tiab] OR \"surgical\"[tiab] OR \"operative\"[tiab]) AND (\"acute\"[tiab] OR \"non-displaced\"[tiab] OR \"nondisplaced\"[tiab] OR \"undisplaced\"[tiab] OR \"minimally displaced\"[tiab] OR \"waist\"[tiab]) AND (\"network meta-analysis\"[tiab] OR \"meta-analysis\"[tiab] OR \"systematic review\"[tiab] OR meta-analysis[pt] OR systematic review[pt])",
+          "since": "2023-12-19",
+          "ok": true,
+          "total_hits": 6,
+          "retrieved": 6,
+          "truncated": false
+        },
+        "manual_gates": {
+          "connected_rct_network": true,
+          "transitivity": true,
+          "substantive_novelty": true
+        }
+      },
+      "prospero_hits": [
+        {
+          "accession_number": "CRD420261472250",
+          "title": "Surgical fixation versus conservative treatment of nondisplaced scaphoid waist fractures: a meta-analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1472250",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261472250",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid waist fractures",
+            "scaphoid",
+            "conservative",
+            "surgical",
+            "nondisplaced",
+            "waist"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261472250",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261445169",
+          "title": "Conservative treatment versus percutaneous screw fixation for acute non-displaced or minimally displaced proximal two-thirds of scaphoid fractures: a systematic review protocol.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1445169",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261445169",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "conservative",
+            "screw fixation",
+            "percutaneous",
+            "acute",
+            "non-displaced",
+            "minimally displaced"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261445169",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261324973",
+          "title": "Effectiveness and outcomes of Cast Immobilization in Adults with Scaphoid Waist Fractures Compared With Surgical Fixation: A Systematic Review and Meta‑Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1324973",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261324973",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid waist fractures",
+            "scaphoid",
+            "cast",
+            "immobilization",
+            "surgical",
+            "waist"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261324973",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251054950",
+          "title": "Is Robotic-Assisted Better Than Freehand Technique for Scaphoid Screw Fixation in Acute Scaphoid Fracture Case?: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1054950",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251054950",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid",
+            "screw fixation",
+            "acute"
+          ],
+          "adjudication": "different",
+          "group": "CRD420251054950",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42025639484",
+          "title": "Efficacy of Percutaneous Screw Fixation with Acutrak Screws versus Cast immobilization for Nondisplaced Scaphoid Fractures: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "639484",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42025639484",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "cast",
+            "immobilization",
+            "screw fixation",
+            "percutaneous",
+            "nondisplaced"
+          ],
+          "adjudication": "different",
+          "group": "CRD42025639484",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024549205",
+          "title": "omparing Outcomes of Surgical and Nonsurgical Management for Minimally Displaced Scaphoid Waist Fractures: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "549205",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024549205",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid waist fractures",
+            "scaphoid",
+            "surgical",
+            "minimally displaced",
+            "waist"
+          ],
+          "adjudication": "different",
+          "group": "CRD42024549205",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024524604",
+          "title": "A systematic review of outcomes of two-screw fixation compared to one screw fixation of of acute or chronic scaphoid waist fractures.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "524604",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024524604",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid waist fractures",
+            "scaphoid",
+            "screw fixation",
+            "acute",
+            "waist"
+          ],
+          "adjudication": "different",
+          "group": "CRD42024524604",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42022311429",
+          "title": "Comparison of Conservative Treatment and Surgery Treatment for Acute Scaphoid Fracture: A meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "311429",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022311429",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid",
+            "conservative",
+            "surgery",
+            "acute"
+          ],
+          "adjudication": "different",
+          "group": "CRD42022311429",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021282922",
+          "title": "A Systematic Review and Meta-Analysis Compared Surgical Fixtion with Conservative Treatment for Acute Nondisplaced or Minimally Displaced Scaphoid Fractures",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "282922",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021282922",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "conservative",
+            "surgical",
+            "acute",
+            "nondisplaced",
+            "minimally displaced"
+          ],
+          "adjudication": "different",
+          "group": "CRD42021282922",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021257031",
+          "title": "Determining the success of clinical outcomes for thumb immobilisation compared to no thumb immobilisation in adult non-displaced, non-surgically managed scaphoid fractures: A systematic review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "257031",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021257031",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "immobilisation",
+            "non-displaced"
+          ],
+          "adjudication": "different",
+          "group": "CRD42021257031",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42019147309",
+          "title": "A protocol for a systematic review and meta-analysis of randomised controlled trials comparing surgical and conservative treatment of undisplaced or displaced (≤2mm) acute scaphoid fractures",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2019,
+          "record_id": "147309",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42019147309",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "conservative",
+            "surgical",
+            "acute",
+            "undisplaced"
+          ],
+          "adjudication": "different",
+          "group": "CRD42019147309",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261572280",
+          "title": "Vascularized Versus Non-vascularized Bone Grafting for Scaphoid Nonunion: A Systematic Review and Meta-Analysis of Comparative Effectiveness and Clinical Treatment-Effect Modifiers.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1572280",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261572280",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD420261572280",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261572205",
+          "title": "Reduction and Association of the Scaphoid and Lunate (RASL) for Chronic Scapholunate Instability: A Systematic Review and Meta-Analysis of Clinical and Radiographic Outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1572205",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261572205",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD420261572205",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261483274",
+          "title": "Screw Versus Plate Fixation for Scaphoid Nonunion: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1483274",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261483274",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD420261483274",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261497221",
+          "title": "When Should the Proximal Pole Be Preserved or Excised in Scaphoid Nonunion With a Small Proximal Pole Fragment? A Systematic Review and Treatment Algorithm",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1497221",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261497221",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion",
+            "excluded:proximal pole"
+          ],
+          "adjudication": null,
+          "group": "CRD420261497221",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261494023",
+          "title": "Does Asymptomatic or Minimally Symptomatic Scaphoid Nonunion Require Surgery? A Systematic Review of Natural History and Evidence for Prophylactic Reconstruction",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1494023",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261494023",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "surgery",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD420261494023",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261477366",
+          "title": "Cast Immobilization versus Surgical Fixation for Acute Scaphoid Fractures in Pediatric Patients",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1477366",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261477366",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "cast",
+            "immobilization",
+            "surgical",
+            "acute",
+            "excluded:pediatric"
+          ],
+          "adjudication": null,
+          "group": "CRD420261477366",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261485530",
+          "title": "Implant-related complications of headless compression screw versus Kirschner-wire fixation in scaphoid nonunion: systematic review and meta-analysis with an audit of complication reporting",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1485530",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261485530",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD420261485530",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261430268",
+          "title": "Single versus Augmented Headless Compression Screw Construct (Two Screws or Screw with Kirschner Wire Augmentation) for Unstable Scaphoid Waist and Proximal Pole Fractures: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1430268",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261430268",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "waist",
+            "excluded:proximal pole"
+          ],
+          "adjudication": null,
+          "group": "CRD420261430268",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261405475",
+          "title": "Bony union outcomes in isolated scaphoid fractures (ISF) versus trans-scaphoid perilunate fracture dislocations (TSPFD): a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1405475",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261405475",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD420261405475",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261416197",
+          "title": "Diagnostic Accuracy of Artificial Intelligence Systems for Radiograph-Based Detection of Scaphoid Fractures: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1416197",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261416197",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD420261416197",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261335482",
+          "title": "Comparison of volar buttress plating and headless compression screw forvfixation of scaphoid nonunion: A meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1335482",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261335482",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD420261335482",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261278125",
+          "title": "Outcome Reporting in Scaphoid Fracture Studies: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1278125",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261278125",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD420261278125",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251115722",
+          "title": "Percutaneous Versus Open Surgical Fixation for Scaphoid Fractures: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1115722",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251115722",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "percutaneous",
+            "surgical"
+          ],
+          "adjudication": null,
+          "group": "CRD420251115722",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251252239",
+          "title": "Diagnostic Performance of Imaging for Scaphoid Proximal Pole Osteonecrosis: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1252239",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251252239",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:proximal pole"
+          ],
+          "adjudication": null,
+          "group": "CRD420251252239",
+          "also_registered_as": [
+            "OSF:sp58v"
+          ]
+        },
+        {
+          "accession_number": "CRD420251132222",
+          "title": "Scapholunate Injuries in the Context of Acute Scaphoid Fractures: A Systematic Literature Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1132222",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251132222",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "acute"
+          ],
+          "adjudication": null,
+          "group": "CRD420251132222",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251004692",
+          "title": "Outcomes following scaphoid prosthetic arthroplasty: A systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1004692",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251004692",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD420251004692",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024510873",
+          "title": "Options for Diagnostic Imaging of Occult Scaphoid fractures：A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "510873",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024510873",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD42024510873",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023416520",
+          "title": "A systematic review and meta-analysis of machine learning models in scaphoid fracture detection",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "416520",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023416520",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD42023416520",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023452700",
+          "title": "Graft Choice for Managing Scaphoid Nonunion: Umbrella Review of systemic reviews and meta analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "452700",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023452700",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD42023452700",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023399012",
+          "title": "A systematic review of arthroscopic versus open bone grafting for scaphoid nonunion.",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "399012",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023399012",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "CRD42023399012",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021290224",
+          "title": "Which clinical features predict an occult scaphoid fracture in adults? A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "290224",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021290224",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD42021290224",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021285510",
+          "title": "Conservative treatment of scaphoid fracture: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "285510",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021285510",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid",
+            "conservative"
+          ],
+          "adjudication": null,
+          "group": "CRD42021285510",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020220719",
+          "title": "Bone grafting for scaphoid non-union surgery: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "220719",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020220719",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "surgery",
+            "excluded:scaphoid non-union"
+          ],
+          "adjudication": null,
+          "group": "CRD42020220719",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020176017",
+          "title": "Diagnostic performance of cone-beam computed tomography in scaphoid fractures – A systematic review and diagnostic meta-analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "176017",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020176017",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD42020176017",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020151072",
+          "title": "Bayesian statistics to estimate diagnostic probability of scaphoid fractures from clinical exams: a meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "151072",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020151072",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid"
+          ],
+          "adjudication": null,
+          "group": "CRD42020151072",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42018093932",
+          "title": "Comparison of closed surgery and open surgery for scaphoid fracture",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2018,
+          "record_id": "93932",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42018093932",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid fracture",
+            "scaphoid",
+            "surgery"
+          ],
+          "adjudication": null,
+          "group": "CRD42018093932",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42015030099",
+          "title": "Return to work and morbidity in conservative immobilization vs. percutaneous scaphoid fixation: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2015,
+          "record_id": "30099",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42015030099",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "immobilization",
+            "conservative",
+            "percutaneous"
+          ],
+          "adjudication": null,
+          "group": "CRD42015030099",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42012003258",
+          "title": "A systematic review of literature of factors affecting the outcome of surgery for non-union of the scaphoid",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2012,
+          "record_id": "3258",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42012003258",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "surgery"
+          ],
+          "adjudication": null,
+          "group": "CRD42012003258",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261613258",
+          "title": "Probability of Avoiding Surgery After Initial Nonoperative Management and of Reoperation After Primary Surgery for Upper Extremity Fractures: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1613258",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261613258",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261564140",
+          "title": "Determinants of union after platelet-rich plasma for delayed union and non-union of long bones: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1564140",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261564140",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261547303",
+          "title": "Does adding computed tomography to plain radiographs change treatment decisions and observer agreement in adults with distal radius fractures? A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1547303",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261547303",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261540607",
+          "title": "Return to sport and return to work after operatively treated acetabular and pelvic ring fractures: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1540607",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261540607",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261520841",
+          "title": "Conservative Versus Surgical Management of Bony Mallet Finger Fractures of the Hand: A Systematic Literature Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1520841",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261520841",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261501929",
+          "title": "From Elective Precision to Emergency Reality: Robotic and Navigation-Assisted Surgery in Acute Orthopedic Trauma",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1501929",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261501929",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261486370",
+          "title": "Return-to-Play Criteria and Outcomes After Distal Radius Fractures in Athletes: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1486370",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261486370",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261494951",
+          "title": "Extracorporeal shock wave therapy for carpal tunnel syndrome and other wrist and hand disorders: a systematic review and meta-analysis separating comparator and time since treatment",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1494951",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261494951",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261490856",
+          "title": "Intramedullary Screw Fixation Versus Percutaneous Pinning for Proximal Phalanx Fractures: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1490856",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261490856",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261488028",
+          "title": "Head-Preserving Surgery for Neglected Femoral Neck Fracture Without Prior Surgical Fixation: A Systematic Review and Proportional Meta-Analysis of Union and Avascular Necrosis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1488028",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261488028",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261456997",
+          "title": "Diagnostic Accuracy of Four-Dimensional (Dynamic) Computed Tomography for the Detection of Scapholunate Instability Against an Arthroscopic Reference Standard: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1456997",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261456997",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261389869",
+          "title": "Efficacy and Safety of Different Fixation Methods Compared with Cast Immobilization in Elderly Patients with Distal Radius Fractures: A Systematic Review and Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1389869",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261389869",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261387256",
+          "title": "Comparison of ACDF with two-screw versus four-screw zero-profile implant for the treatment of one-level cervical degenerative disease: A systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1387256",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261387256",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261384055",
+          "title": "Diagnostic Accuracy of Clinical Signs and Imaging Findings in Non-Fatal Strangulation: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1384055",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261384055",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261374360",
+          "title": "Accuracy and Readability of Large Language Models for Patient Education in Hand and Upper Extremity Surgery: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1374360",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261374360",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261364808",
+          "title": "Operative versus Non-Operative Management of Complete Scapholunate Ligament Rupture: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1364808",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261364808",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261333812",
+          "title": "Comparative Efficacy and Safety of Surgical Interventions for Pediatric Radial Neck Fractures: A Systematic Review and Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1333812",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261333812",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261280166",
+          "title": "Association Between Third Fragment Displacement and Nonunion in Surgically Treated Femoral Shaft Fractures: A Systematic Review Protocol",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1280166",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261280166",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261289947",
+          "title": "Treatment of scapholunate ligament injuries: repair using the RASL technique.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1289947",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261289947",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261525648",
+          "title": "Clinical impact and diagnostic accuracy of commercially available artificial intelligence software for fracture detection on radiographs: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1525648",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261525648",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251271563",
+          "title": "Neglected Perilunate Fracture-Dislocations: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1271563",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251271563",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251238006",
+          "title": "Efficacy and Safety of Mesenchymal Stem Cell Therapy for Long-Bone Fracture Nonunions in Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1238006",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251238006",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251238019",
+          "title": "Does Plate And Screw Fixation Result In Faster Union But Similar Outcomes Compared With Screw Fixation In Isolated Hoffa Fracture? A Systematic Review and A call for Randomized Comparative Studies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1238019",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251238019",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251233821",
+          "title": "A Systematic review of circumferential casting vs splinting for non-operative distal radius fracture management; evaluation of functional, radiologic and subjective pain outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1233821",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251233821",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251084751",
+          "title": "Is there any added advantage of stump stabilization after distal ulna excision in giant cell tumors?",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1084751",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251084751",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251086731",
+          "title": "Therapeutic approaches for chronic Scapholunate ligament injury: Systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1086731",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251086731",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251053127",
+          "title": "Systematic Review of Outcome Reporting in Clinical Studies of Distal Radius Fractures",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1053127",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251053127",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024525992",
+          "title": "Management and outcomes of pediatric acute perilunate dislocation : a systematic review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "525992",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024525992",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022330933",
+          "title": "Orthopedic Injuries in Motocross Racers: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "330933",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022330933",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42021295319",
+          "title": "Quality of patient-reported outcome measures used in NIHR HTA funded randomised controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "295319",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021295319",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42020225511",
+          "title": "Clinical outcomes following fixation of metacarpal fractures ten years after introduction of intramedullary headless screws: a systematic review and meta-analysis of operative management options",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "225511",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020225511",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42020178580",
+          "title": "Presentation and Complications after Perilunate Dislocation: Protocol for a Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "178580",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020178580",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42019126299",
+          "title": "Developing a core outcome set for hand fractures and joint injuries in adults: a systematic review of treatment outcomes",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2019,
+          "record_id": "126299",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42019126299",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42018102845",
+          "title": "A review of randomized controlled trials on the effectiveness of the treatment interventions for hand fractures and joint injuries",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2018,
+          "record_id": "102845",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42018102845",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        }
+      ],
+      "inplasy_hits": [],
+      "osf_hits": [
+        {
+          "accession_number": "OSF:sp58v",
+          "title": "Diagnostic Performance of Imaging for Scaphoid Proximal Pole Osteonecrosis: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "year_first_published": 2026,
+          "date": "2026-04-10",
+          "template": "Generalized Systematic Review Registration",
+          "is_review": true,
+          "url": "https://osf.io/sp58v/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:proximal pole"
+          ],
+          "adjudication": null,
+          "group": "CRD420251252239",
+          "also_registered_as": [
+            "CRD420251252239"
+          ],
+          "status_from": "CRD420251252239"
+        },
+        {
+          "accession_number": "OSF:fhz8x",
+          "title": "Kinematics of the scaphoid nonunion: a scoping review",
+          "review_status": "registered",
+          "year_first_published": 2026,
+          "date": "2026-04-19",
+          "template": "Generalized Systematic Review Registration",
+          "is_review": true,
+          "url": "https://osf.io/fhz8x/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "OSF:fhz8x",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "OSF:qdcfr",
+          "title": "Is Vascularized Bone Necessary for Scaphoid Nonunion? A Scoping Review of Graft Viability, Vascularized Periosteum, Induced Membranes, and Graft-Free Reconstruction",
+          "review_status": "registered",
+          "year_first_published": 2026,
+          "date": "2026-09-01",
+          "template": "Generalized Systematic Review Registration",
+          "is_review": true,
+          "url": "https://osf.io/qdcfr/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "OSF:qdcfr",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "OSF:tdzs5",
+          "title": "Beyond Bone Grafting: A Systematic Review of Biologic Augmentation in Scaphoid Nonunion",
+          "review_status": "registered",
+          "year_first_published": 2026,
+          "date": "2026-09-27",
+          "template": "Generalized Systematic Review Registration",
+          "is_review": true,
+          "url": "https://osf.io/tdzs5/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "excluded:scaphoid nonunion"
+          ],
+          "adjudication": null,
+          "group": "OSF:tdzs5",
+          "also_registered_as": []
+        }
+      ],
+      "pubmed_hits": [
+        {
+          "pmid": "40321365",
+          "title": "Determining the success of clinical outcomes for thumb immobilization compared to no thumb immobilization in adult non-displaced, non-surgically managed scaphoid fractures: A systematic review.",
+          "journal": "Hong Kong J Occup Ther",
+          "pubdate": "2025/04/30 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40321365/",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid fractures",
+            "scaphoid",
+            "immobilization",
+            "non-displaced"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "41267607",
+          "title": "Comparing Outcomes of Surgical and Nonsurgical Management for Minimally Displaced Scaphoid Waist Fractures: A Systematic Review and Meta-Analysis of randomized Controlled Trials.",
+          "journal": "Clin Ter",
+          "pubdate": "2025/11/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41267607/",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid waist fractures",
+            "scaphoid",
+            "surgical",
+            "minimally displaced",
+            "waist"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "42226878",
+          "title": "Effectiveness and Outcomes of Cast Immobilization in Adults With Scaphoid Waist Fractures Compared With Surgical Fixation: A Systematic Review and Meta-Analysis.",
+          "journal": "Cureus",
+          "pubdate": "2026/05/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42226878/",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid waist fractures",
+            "scaphoid",
+            "cast",
+            "immobilization",
+            "surgical",
+            "waist"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "41983461",
+          "title": "Comparing Conservative and Surgical Treatment of Acute Nondisplaced Fractures of the Scaphoid Based on Fracture Location: A Systematic Review and Meta-Analysis.",
+          "journal": "J Am Acad Orthop Surg",
+          "pubdate": "2026/08/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41983461/",
+          "overlap": "high",
+          "matched_terms": [
+            "scaphoid",
+            "conservative",
+            "surgical",
+            "acute",
+            "nondisplaced"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "39664356",
+          "title": "Arthroscopic Versus Open Bone Grafting and Internal Fixation of Scaphoid Nonunion-A Systematic Review.",
+          "journal": "Indian J Orthop",
+          "pubdate": "2024/08/19 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39664356/",
+          "overlap": "partial",
+          "matched_terms": [
+            "scaphoid",
+            "internal fixation",
+            "excluded:scaphoid nonunion"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "43175092",
+          "title": "Hand and Wrist Injuries in Athletes: Diagnosis, Management, and Return to Play.",
+          "journal": "J Clin Med",
+          "pubdate": "2026/11/21 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43175092/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        }
+      ],
+      "similar_reviews": [],
+      "active_competitors": [],
+      "equivalent_reviews": [],
+      "needs_adjudication": [],
+      "latest_review": null
+    }
+  ]
+}

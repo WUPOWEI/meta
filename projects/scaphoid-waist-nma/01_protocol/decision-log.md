@@ -53,3 +53,10 @@ Defaults chosen by the agent, open for the user to change:
 - Databases: PubMed + Scopus (mandatory), CENTRAL by manual export, ClinicalTrials.gov + ICTRP. No language or date limit.
 - RoB 2 (+ ROB-MEN); certainty CINeMA; software gemtc + netmeta.
 - PROSPERO registration: pending (must be done before the Stage 02 search).
+
+## 2026-12-19 — Scopus deferred
+
+Scopus API key saved as a network secret, but the Search API answers "Requestor configuration settings
+insufficient" from the cloud (needs institutional IP or insttoken). User: leave Scopus for now. Scopus is a
+mandatory database in this pipeline: it must be searched before screening is final, or its absence justified
+in Methods and Limitations.

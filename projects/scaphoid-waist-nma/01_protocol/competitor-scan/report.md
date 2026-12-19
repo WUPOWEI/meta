@@ -11,7 +11,7 @@ Records registered in more than one registry are grouped as one review (`same re
 
 ## scaphoid-waist-nma — GO
 
-Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid waist fractures: a network meta-analysis
+Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid fractures: a network meta-analysis
 
 - competitor scan clean and all manual gates passed
 

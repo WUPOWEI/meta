@@ -81,4 +81,43 @@ lost points (recent literature, outcome reporting as ratios) are structural for 
   quasi-randomised trials, to add trials and edges.
 - **STOP**: fall back to a pairwise or narrative design.
 
-**Decision**: _pending user_.
+**Decision (user, 2026-12-19)**: REVISE — widen population and design (see below).
+
+## Revision 1 (2026-12-19) — wider PICO, 2-hour mini-assessment
+
+**Changes**: population = acute non-displaced or minimally displaced (≤2 mm) scaphoid fractures, **any location**
+(waist = main subgroup; sensitivity analysis restricted to waist). Design = RCTs **and quasi-RCTs**
+(quasi-RCTs in a sensitivity analysis).
+
+**Extra searches** (PubMed: quasi-random / alternate allocation / controlled trial; splint / brace / orthosis /
+above- and below-elbow). New candidates:
+
+| Study (PMID) | Year | n | Design | Arms → node | Status |
+|---|---|---|---|---|---|
+| Alho (1199711) | 1975 | 100 fractures | quasi-RCT (alternate allocation) | above-elbow (C) vs below-elbow cast | **add**; strengthens C node |
+| Arora (17004075) | 2007 | 47 (44 analysed) | prospective controlled, allocation method unclear | screw (D) vs cast | **check full text** (RCT/quasi-RCT?) |
+| Clay (1894676), Gellman (2925707) | 1991, 1989 | – | RCT | – | now fully in scope (any location) |
+| Vinnars (17966028) | 2007 | 52 | RCT | – | companion cost report of Vinnars 2008, not a new trial |
+| Lawton (17727015) | 2007 | – | volunteers | – | exclude |
+
+**Re-score**
+
+| Criterion | Before | After | Note |
+|---|---|---|---|
+| 1. Study quantity | 1 | 1 | about 13–14 trials (still 10–14) |
+| 2. Study quality | 2 | 2 | RCTs plus 1–2 quasi-RCTs |
+| 3. Outcome reporting | 1 | 1 | unchanged |
+| 4. Clinical homogeneity | 1 | 1 | unchanged |
+| 5. Population similarity | 2 | 1 | locations mixed (proximal pole heals worse); handled by subgroup/sensitivity |
+| 6. Data extractability | 1 | 1 | unchanged |
+| 7. Recent literature | 0 | 0 | Alho 1975 is older still |
+| 8. Precedent | 2 | 2 | unchanged |
+| **Total** | **10/16** | **9/16** | still band 8–11 (RECONSIDER) |
+
+**Reading**: widening added 1–2 trials and a second A/B–C edge (Alho), so the network is a little sturdier,
+but it does not lift the score; the rubric's rule (GO only if ≥14 after revision) is not met.
+What would add trials: Chinese databases (CNKI, Wanfang), where percutaneous screw vs cast RCTs are often
+published, and trial registries (ClinicalTrials.gov, WHO ICTRP) for unpublished trials.
+
+**Decision**: _pending user_ — proceed as an explicitly exploratory NMA with stated limitations,
+add CNKI/Wanfang + registries, or stop.

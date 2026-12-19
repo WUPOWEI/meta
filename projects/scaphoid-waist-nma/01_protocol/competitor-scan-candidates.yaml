@@ -6,18 +6,18 @@ scan:
 
 candidates:
   - id: scaphoid-waist-nma
-    title: "Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid waist fractures: a network meta-analysis"
-    review_question: "In adults with acute non-displaced (or minimally displaced) scaphoid waist fractures, how do different cast types (thumb spica, Colles/below-elbow without thumb, above-elbow) compare with percutaneous/minimally invasive screw fixation for union, time to union, function and complications?"
+    title: "Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid fractures: a network meta-analysis"
+    review_question: "In adults with acute non-displaced (or minimally displaced) scaphoid fractures (any location, waist as main subgroup), how do different cast types (thumb spica, Colles/below-elbow without thumb, above-elbow) compare with percutaneous/minimally invasive screw fixation for union, time to union, function and complications?"
     analysis: nma
     pico:
       condition: ["scaphoid fracture", "scaphoid fractures", "scaphoid waist fracture", "scaphoid waist fractures",
                   "fracture of the scaphoid", "scaphoid"]
-      population: ["adults with acute non-displaced or minimally displaced scaphoid waist fractures"]
+      population: ["adults with acute non-displaced or minimally displaced scaphoid fractures, any location"]
       intervention: ["cast", "casting", "plaster", "immobilisation", "immobilization", "thumb spica", "below-elbow",
                      "above-elbow", "Colles cast", "conservative", "nonoperative", "non-operative",
                      "screw fixation", "percutaneous", "internal fixation", "Herbert screw", "surgery", "surgical", "operative"]
       setting: ["acute", "non-displaced", "nondisplaced", "undisplaced", "minimally displaced", "waist"]
-      exclude_terms: ["scaphoid nonunion", "scaphoid non-union", "established nonunion", "proximal pole", "children", "paediatric", "pediatric"]
+      exclude_terms: ["scaphoid nonunion", "scaphoid non-union", "established nonunion", "children", "paediatric", "pediatric"]
       outcomes: ["union", "time to union", "nonunion", "PRWE", "DASH", "return to work", "complications"]
     key_trials:
       - {name: "SWIFFT", pmid: "32771106", date: "2020-08"}

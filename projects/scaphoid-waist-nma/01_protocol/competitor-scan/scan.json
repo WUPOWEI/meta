@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scanned_at": "2026-12-19T07:22:52+00:00",
+    "scanned_at": "2026-12-19T07:34:08+00:00",
     "positive_control": {
       "ok": true,
       "accession": "CRD420251083802",
@@ -24,7 +24,7 @@
   "results": [
     {
       "id": "scaphoid-waist-nma",
-      "title": "Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid waist fractures: a network meta-analysis",
+      "title": "Comparative effectiveness of cast types (thumb spica, thumb-free, above-elbow) and percutaneous screw fixation for acute non-displaced scaphoid fractures: a network meta-analysis",
       "decision": "GO",
       "reasons": [
         "competitor scan clean and all manual gates passed"
@@ -1865,8 +1865,7 @@
           "overlap": "partial",
           "matched_terms": [
             "scaphoid",
-            "excluded:scaphoid nonunion",
-            "excluded:proximal pole"
+            "excluded:scaphoid nonunion"
           ],
           "adjudication": null,
           "group": "CRD420261497221",
@@ -1944,8 +1943,7 @@
           "overlap": "partial",
           "matched_terms": [
             "scaphoid",
-            "waist",
-            "excluded:proximal pole"
+            "waist"
           ],
           "adjudication": null,
           "group": "CRD420261430268",
@@ -2054,8 +2052,7 @@
           "registry": "PROSPERO",
           "overlap": "partial",
           "matched_terms": [
-            "scaphoid",
-            "excluded:proximal pole"
+            "scaphoid"
           ],
           "adjudication": null,
           "group": "CRD420251252239",
@@ -2777,8 +2774,7 @@
           "registry": "OSF",
           "overlap": "partial",
           "matched_terms": [
-            "scaphoid",
-            "excluded:proximal pole"
+            "scaphoid"
           ],
           "adjudication": null,
           "group": "CRD420251252239",

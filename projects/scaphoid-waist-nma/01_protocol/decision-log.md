@@ -34,3 +34,10 @@ pairwise or narrative synthesis, or has no cast arm. Reasons per ID are in `comp
 
 **Gates (user, 2026-12-19)**: `connected_rct_network: true`, `transitivity: true` (preliminary, abstract-level;
 transitivity re-checked at Stage 03b). **Third scan: `GO`** — competitor scan clean and all manual gates passed.
+
+## 2026-12-19 — Feasibility
+
+Feasibility 10/16 (RECONSIDER). User chose **REVISE**: population widened to non-displaced or minimally displaced
+scaphoid fractures of any location (waist = main subgroup), quasi-RCTs allowed (sensitivity analysis).
+Competitor scan re-run with the wider title/population: **GO**. Mini re-assessment: 9/16 (population less
+uniform; +Alho 1975 quasi-RCT, Arora 2007 to check). Decision on how to proceed pending.

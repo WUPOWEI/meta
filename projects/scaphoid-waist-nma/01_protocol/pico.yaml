@@ -1,0 +1,130 @@
+# Protocol — scaphoid-waist-nma (draft 2026-12-19)
+# Cast types and screw fixation for acute non-displaced scaphoid fractures: network meta-analysis
+population:
+  description: "Adults with an acute (treatment started within 3 weeks of injury) non-displaced or minimally displaced (<=2 mm) scaphoid fracture confirmed on radiographs, CT or MRI"
+  age_range: ">=16 years (trials with a small share of adolescents are kept; flagged in restrictions)"
+  condition: "Acute scaphoid fracture, any location (waist = main subgroup)"
+intervention:
+  description: >-
+    Network nodes:
+    A below-elbow thumb spica cast (scaphoid cast including the thumb; reference);
+    B below-elbow thumb-free cast (Colles-type / forearm gauntlet);
+    C above-elbow cast (long-arm or Munster, with or without thumb, for at least the first weeks);
+    D screw fixation (percutaneous, minimally invasive, arthroscopic-assisted or open headless compression screw).
+    Cast material (plaster vs synthetic) and wrist position (flexion vs extension) are not separate nodes.
+comparison:
+  description: "Any other node above; reference treatment A (below-elbow thumb spica cast)"
+outcomes:
+  primary:
+    - name: "Nonunion"
+      type: "binary"
+      unit: "OR (arm-level Bayesian NMA); also RR and risk difference per 1,000"
+  secondary:
+    - name: "Function (patient-reported wrist score: PRWE preferred, else DASH, PEM, Mayo, other)"
+      type: "continuous"
+      unit: "SMD; MD on PRWE where possible"
+    - name: "Time to radiographic union"
+      type: "continuous"
+      unit: "MD in weeks"
+    - name: "Return to work"
+      type: "continuous"
+      unit: "MD in weeks (or days)"
+    - name: "Grip strength"
+      type: "continuous"
+      unit: "MD in % of uninjured side"
+    - name: "Complications (any, and serious complications)"
+      type: "binary"
+      unit: "OR / RR"
+    - name: "Delayed union or change of treatment (conversion to surgery)"
+      type: "binary"
+      unit: "OR / RR"
+setting:
+  timeframe: "Database inception to search date; no date limit"
+  geography: "Any; no language restriction"
+study_types:
+  include:
+    - "Randomised controlled trials (parallel group)"
+    - "Quasi-randomised controlled trials (alternation, date of birth, record number) — sensitivity analysis"
+    - "Companion reports and long-term follow-ups of included trials (merged per trial)"
+  exclude:
+    - "Non-randomised cohort or case-control studies, case series"
+    - "Suspected (radiographically occult, unconfirmed) scaphoid fractures"
+    - "Displaced fractures (>2 mm), established nonunion, delayed presentation (>3 weeks)"
+    - "Perilunate fracture-dislocations and multiple carpal injuries"
+    - "Children (open physes) only"
+    - "Trials comparing only variants within one node (e.g. wrist position, cast material, screw type, approach)"
+    - "Cadaveric, biomechanical, volunteer and imaging-only studies"
+analysis_type:
+  preliminary: "nma_candidate"
+  confirmed: ""
+  confirmation_stage: "03_screening"
+  rationale: "4 treatments (3 cast types + screw); preliminary network A-B, A-C, A-D, B-D, C-D with closed loops"
+  single_arm_proportion: "0%"
+  transitivity_plausible: "uncertain"
+  network_connected: "yes"
+subgroup_analyses:
+  - name: "Fracture location"
+    variable: "waist only vs mixed locations"
+    rationale: "proximal pole fractures unite less often"
+  - name: "Displacement"
+    variable: "non-displaced only vs including 1-2 mm displacement"
+    rationale: "displacement raises nonunion risk (SWIFFT stratified on it)"
+sensitivity_analyses:
+  - "Exclude quasi-randomised trials"
+  - "Exclude trials at high overall risk of bias (RoB 2)"
+  - "Waist fractures only"
+  - "Node D restricted to percutaneous / minimally invasive fixation (drop open fixation)"
+  - "Trials whose cast type had to be inferred: excluded, or assigned to node A"
+  - "Union confirmed by CT vs radiographs only"
+  - "Fixed-effect vs random-effects; alternative heterogeneity priors"
+registration:
+  status: "pending"
+  registry: "PROSPERO"
+  id: ""
+  date: ""
+estimand:
+  target_population: "Adults with acute non-displaced or minimally displaced scaphoid fractures, as in the trial populations"
+  summary_measure: "OR (conditional, arm-level binomial model) for nonunion; RR and RD per 1,000 for presentation"
+  intercurrent_events: "Treatment policy: early fixation of a delayed union or confirmed nonunion in a cast arm stays in the cast arm; the nonunion counts when diagnosed"
+  scale_of_interpretation: "Absolute risk per 1,000 (baseline risk from the reference-node arms of included trials)"
+  mid:
+    value: "PRWE 6 points (function); nonunion: none prespecified"
+    source: "SWIFFT protocol, Dias 2016 BMC Musculoskelet Disord (PMID 27260639)"
+  pre_specified_effect_modifiers: ["fracture location", "displacement (0 vs 1-2 mm)", "union imaging (CT vs radiograph)", "cast duration", "trial era (before vs after 2000)"]
+analysis_plan:
+  reference: "A_BE_thumb_spica"
+  outcomes:
+    - name: "nonunion"
+      measure: OR
+      mid: none
+      mid_reason: "No published minimal important difference for nonunion risk; absolute risk differences per 1,000 are reported and interpreted against no effect"
+    - name: "function (patient-reported wrist score)"
+      measure: SMD
+      mid: 0.5
+      mid_source: "Norman GR, et al. Med Care 2003 (half a standard deviation); on the PRWE scale 6 points (SWIFFT, PMID 27260639)"
+    - name: "time to union"
+      measure: MD
+      mid: none
+      mid_reason: "No established minimal important difference for time to radiographic union"
+    - name: "return to work"
+      measure: MD
+      mid: none
+      mid_reason: "No established minimal important difference; weeks off work reported descriptively against no effect"
+    - name: "grip strength"
+      measure: MD
+      mid: none
+      mid_reason: "No established minimal important difference for % grip strength after scaphoid fracture"
+  timepoints:
+    applicable: true
+    windows: ["early:0-16:12", "mid:17-39:26", "one_year:40-78:52", "long:79-600:260"]
+    rule: closest
+    sensitivity_rules: [latest]
+    reason: "Function, grip and range of motion are measured repeatedly; primary time point 52 weeks. Nonunion and time to union use the trial's final radiographic assessment."
+  harms_outcomes: ["any complication", "serious complication (reoperation, infection, CRPS, nerve injury, screw problems)", "cast-related complication"]
+  restrictions: ["non_waist_included", "quasi_randomised", "cast_type_inferred", "adolescents_included"]
+  software: "R: gemtc (arm-level Bayesian NMA, JAGS), netmeta (frequentist sensitivity, net heat, node-splitting), meta"
+certainty:
+  framework: "CINeMA"
+  nma_conclusions: "minimally contextualised"
+  rob_tool: "RoB 2"
+  rob_me: true

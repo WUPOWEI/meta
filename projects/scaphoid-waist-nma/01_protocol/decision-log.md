@@ -41,3 +41,15 @@ Feasibility 10/16 (RECONSIDER). User chose **REVISE**: population widened to non
 scaphoid fractures of any location (waist = main subgroup), quasi-RCTs allowed (sensitivity analysis).
 Competitor scan re-run with the wider title/population: **GO**. Mini re-assessment: 9/16 (population less
 uniform; +Alho 1975 quasi-RCT, Arora 2007 to check). Decision on how to proceed pending.
+
+## 2026-12-19 — Protocol draft (Stage 01)
+
+User chose to proceed as an exploratory NMA without Chinese databases (limitation stated).
+Defaults chosen by the agent, open for the user to change:
+- Nodes: A BE thumb spica (reference), B BE thumb-free, C above-elbow, D screw fixation (open fixation kept in D;
+  percutaneous-only sensitivity analysis). Wrist position and cast material are not nodes.
+- Primary outcome: nonunion (OR, arm-level Bayesian NMA; RR and RD per 1,000 reported). Function SMD, MID 0.5 SD /
+  PRWE 6 points (SWIFFT). Primary time point 52 weeks.
+- Databases: PubMed + Scopus (mandatory), CENTRAL by manual export, ClinicalTrials.gov + ICTRP. No language or date limit.
+- RoB 2 (+ ROB-MEN); certainty CINeMA; software gemtc + netmeta.
+- PROSPERO registration: pending (must be done before the Stage 02 search).
